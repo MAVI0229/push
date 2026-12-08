@@ -2,3 +2,6 @@ Pizza
 Burger
 Pasta
 Sushi
+Mojito
+French-Fries
+Chines
