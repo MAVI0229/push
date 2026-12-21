@@ -1,9 +1,1 @@
-Pizza
-Burger
-Pasta
-Sushi
-Mojito
-French-Fries
-Chines
-icecream 
-chocklates
+print(hello world!).
